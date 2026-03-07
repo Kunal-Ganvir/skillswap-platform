@@ -1,0 +1,112 @@
+/* Auth.css - Final Professional Version */
+
+/* 1. Global Reset & Centering */
+body {
+  background-color: #f3f4f6; /* Modern light gray background */
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 2. Container to stack Header above the forms */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* 3. SkillSwap Heading (Top-Middle) */
+.main-heading {
+  font-size: 4rem;
+  color: #4f46e5; /* Professional Indigo */
+  font-weight: 800;
+  margin-bottom: 40px; 
+  text-align: center;
+  letter-spacing: -1px;
+}
+
+
+/* 5. Individual Form Box Styling */
+.auth-box {
+  width: 320px;
+  text-align: center;
+}
+
+.auth-box h2 {
+  color: #1e293b;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 6. Professional Input Fields */
+.auth-box input {
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.auth-box input:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+/* 7. Professional Buttons */
+.auth-box button {
+  background-color: #4f46e5;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.auth-box button:hover {
+  background-color: #4338ca;
+}
+
+/* 8. Vertical Divider Line */
+.divider {
+  width: 2px;
+  background-color: #e2e8f0;
+  align-self: stretch;
+}
+
+/* 9. Feedback & Toggle Links */
+.feedback {
+  margin-top: 15px;
+  font-size: 14px;
+  padding: 10px;
+  color: #475569;
+}
+
+.toggle-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.link-style {
+  color: #4f46e5;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
